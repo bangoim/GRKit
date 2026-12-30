@@ -1,3 +1,26 @@
+## 1.9.0 (2026-12-30)
+
+### Features
+
+- Show in the live view of M with ISO Auto how dark or bright the picture gets when ISO is at its limit, while Exposure Preview is on.
+- Add Softness to Glow: Weak, Medium, or Strong.
+- Add Dust & Scratches to Grain: Light, Medium, or Heavy.
+- Add Size to Halation: Small, Medium, or Large.
+- Add Snap Dial to Focus Settings on GR III and GR IIIx: with the focus at Snap or with Full Press Snap on, press the up button and turn the control dial to set the Snap distance.
+- Add Wireless Transfer, a module that sends the photos that you reserve on the camera to a computer, with LocalSend over your home Wi-Fi or with AirDrop to a Mac. Add it on the Modules page of the app.
+
+### Fixes
+
+- Fix the camera freeze when Flash has a Top place in ADJ Order.
+- Fix the Crop mask staying on the live view after a crop change during a half-press.
+- Fix the GRK list of RAW Development opening Image Control after Preview.
+- Fix Flash Exposure by distance on GR IV returning to the camera's exposure when another flash is too close to the subject.
+- Flash adds 1/4, 1/8, 1/15, and 1/30 to Slowest Shutter for slow-sync flash, and the setting now applies there on GR III and GR IIIx too.
+- Fix the icons of Shading, Clarity, and Filter Effect in the details of a recipe.
+- A half-press in ADJ applies the previewed recipe, and MENU asks before Update and tells why a recipe or a setting did not apply.
+- Fix the current recipe when several recipes have the same look, and Undo now restores the Fn settings of the look too.
+- Open Recipes in ADJ on Save Settings when no recipe matches, so the first recipe no longer looks selected.
+
 ## 1.8.2 (2026-12-24)
 
 ### Fixes
